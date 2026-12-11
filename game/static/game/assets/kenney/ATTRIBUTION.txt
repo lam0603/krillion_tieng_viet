@@ -1,0 +1,7 @@
+Fish Pack 2.0 by Kenney (https://kenney.nl/assets/fish-pack)
+Source: https://opengameart.org/content/fish-pack-0
+License: CC0 1.0. See License.txt. Artwork is animated with CSS by this project.
+Platformer Characters by Kenney, CC0 1.0: https://opengameart.org/node/69755 (LICENSE-characters.txt)
+Animal Pack Redux by Kenney, CC0 1.0: https://opengameart.org/content/animal-pack-redux (LICENSE-animals.txt)
+
+Fish SVGs were modified to animate their tails in this project.
